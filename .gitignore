@@ -1,0 +1,4 @@
+jenkins-setup/home/
+jenkins-setup/*.war
+jenkins-setup/admin-password.txt
+jenkins-setup/*.log
